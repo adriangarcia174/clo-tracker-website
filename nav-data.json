@@ -1,9 +1,9 @@
 {
-  "asof": "2026-11-30",
+  "asof": "2026-12-02",
   "funds": [
     {
       "changed_on": "2026-11-10",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.78,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-11-11",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.97,
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-11-12",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 8.46,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-11-13",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.68,
@@ -117,7 +117,7 @@
     },
     {
       "changed_on": "2026-11-20",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-02",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.58,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.65,
-      "chg_pct": 0.043307000000000005
+      "price": 2.63,
+      "chg_pct": -0.007547000000000001
     },
     "EIC": {
-      "price": 9.15,
-      "chg_pct": -0.010811
+      "price": 9.08,
+      "chg_pct": -0.0076500000000000005
     },
     "OXLC": {
-      "price": 5.11,
-      "chg_pct": 0.017928
+      "price": 5.16,
+      "chg_pct": 0.009785
     },
     "SPMC": {
-      "price": 7.08,
-      "chg_pct": 0.095128
+      "price": 6.65,
+      "chg_pct": -0.060734
     },
     "EARN": {
-      "price": 2.63,
-      "chg_pct": -0.036629999999999996
+      "price": 2.6,
+      "chg_pct": -0.011407
     },
     "CCIF": {
-      "price": 1.39,
-      "chg_pct": 0.037313
+      "price": 1.37,
+      "chg_pct": -0.014388000000000001
     },
     "PDCC": {
-      "price": 7.15,
-      "chg_pct": 0.033551000000000004
+      "price": 7.5,
+      "chg_pct": 0.048951
     }
   },
-  "prices_asof": "2026-11-30"
+  "prices_asof": "2026-12-02"
 }
