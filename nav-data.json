@@ -137,28 +137,28 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.72,
-      "chg_pct": 0.030303
+      "price": 2.74,
+      "chg_pct": 0.037879
     },
     "EIC": {
-      "price": 9.24,
-      "chg_pct": 0.009836000000000001
+      "price": 9.19,
+      "chg_pct": 0.004372
     },
     "OXLC": {
-      "price": 5.57,
-      "chg_pct": 0.035316
+      "price": 5.66,
+      "chg_pct": 0.052045
     },
     "SPMC": {
-      "price": 6.79,
-      "chg_pct": -0.004399
+      "price": 6.71,
+      "chg_pct": -0.016129
     },
     "EARN": {
-      "price": 2.58,
-      "chg_pct": -0.011493999999999999
+      "price": 2.55,
+      "chg_pct": -0.022989000000000002
     },
     "CCIF": {
-      "price": 1.38,
-      "chg_pct": 0.013365
+      "price": 1.39,
+      "chg_pct": 0.020708
     },
     "PDCC": {
       "price": 6.49,
