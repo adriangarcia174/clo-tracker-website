@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-04",
+  "asof": "2026-12-07",
   "funds": [
     {
       "changed_on": "2026-11-10",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.78,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-11-11",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.97,
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-11-12",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 8.46,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-11-13",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.68,
@@ -117,7 +117,7 @@
     },
     {
       "changed_on": "2026-11-20",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.58,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.72,
-      "chg_pct": -0.007299
+      "price": 2.67,
+      "chg_pct": -0.018382
     },
     "EIC": {
-      "price": 9.06,
-      "chg_pct": -0.015217000000000001
+      "price": 9,
+      "chg_pct": -0.006623
     },
     "OXLC": {
-      "price": 5.57,
-      "chg_pct": -0.012411
+      "price": 5.48,
+      "chg_pct": -0.016158
     },
     "SPMC": {
-      "price": 6.5,
-      "chg_pct": -0.028401
+      "price": 6.25,
+      "chg_pct": -0.038462
     },
     "EARN": {
-      "price": 2.47,
-      "chg_pct": -0.019841
+      "price": 2.4,
+      "chg_pct": -0.02834
     },
     "CCIF": {
-      "price": 1.38,
-      "chg_pct": 0.022222
+      "price": 1.44,
+      "chg_pct": 0.043478
     },
     "PDCC": {
-      "price": 6.6,
-      "chg_pct": -0.008279
+      "price": 6.42,
+      "chg_pct": -0.027273000000000002
     }
   },
-  "prices_asof": "2026-12-04"
+  "prices_asof": "2026-12-07"
 }
