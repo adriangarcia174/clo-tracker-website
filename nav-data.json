@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "funds": [
     {
       "changed_on": "2026-11-10",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.78,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-11-11",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.97,
@@ -41,7 +41,7 @@
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-09",
       "current_dist": 0.2,
       "freq": 12,
       "latest_nav": 10.49,
@@ -59,27 +59,27 @@
       "update_note": ""
     },
     {
-      "changed_on": "2026-11-12",
-      "checked_on": "2026-12-08",
+      "changed_on": "2026-12-09",
+      "checked_on": "2026-12-09",
       "current_dist": 0.13,
       "freq": 12,
-      "latest_nav": 8.46,
-      "latest_nav_date": "2026-10-31",
+      "latest_nav": 7.98,
+      "latest_nav_date": "2026-11-30",
       "name": "Sound Point Meridian Capital",
-      "nav_basis": "Midpoint of range $8.41-$8.51",
-      "nav_post_date": "2026-11-12",
-      "nav_source": "SPMC 8-K filed 2026-11-12",
+      "nav_basis": "Midpoint of range $7.93-$8.03",
+      "nav_post_date": "2026-12-09",
+      "nav_source": "SPMC 8-K filed 2026-12-09",
       "nii_qtr": 0.28,
-      "prior_nav": 9.09,
-      "prior_nav_date": "2026-09-30",
+      "prior_nav": 8.46,
+      "prior_nav_date": "2026-10-31",
       "qtrly_dist": 0.39,
       "sh_out_mm": 20.84,
       "ticker": "SPMC",
-      "update_note": "New 10/31 NAV $8.46 (was 09/30 $9.09)."
+      "update_note": "New 11/30 NAV $7.98 (was 10/31 $8.46)."
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-09",
       "current_dist": 0.08,
       "freq": 12,
       "latest_nav": 4.16,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-11-13",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.68,
@@ -117,7 +117,7 @@
     },
     {
       "changed_on": "2026-11-20",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.58,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.64,
-      "chg_pct": -0.011236
+      "price": 2.62,
+      "chg_pct": -0.007576
     },
     "EIC": {
-      "price": 8.84,
-      "chg_pct": -0.017778000000000002
+      "price": 8.77,
+      "chg_pct": -0.007919
     },
     "OXLC": {
-      "price": 5.42,
-      "chg_pct": -0.010949
+      "price": 5.555,
+      "chg_pct": 0.024908
     },
     "SPMC": {
-      "price": 6.12,
-      "chg_pct": -0.0208
+      "price": 6.13,
+      "chg_pct": 0.0016339999999999998
     },
     "EARN": {
-      "price": 2.35,
-      "chg_pct": -0.020833
+      "price": 2.4,
+      "chg_pct": 0.021277
     },
     "CCIF": {
-      "price": 1.36,
-      "chg_pct": -0.055556
+      "price": 1.34,
+      "chg_pct": -0.014705999999999999
     },
     "PDCC": {
-      "price": 6.405,
-      "chg_pct": -0.002336
+      "price": 6.4054,
+      "chg_pct": 6.2e-05
     }
   },
-  "prices_asof": "2026-12-08"
+  "prices_asof": "2026-12-09"
 }
