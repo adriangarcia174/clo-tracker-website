@@ -1,43 +1,43 @@
 {
-  "asof": "2026-12-09",
+  "asof": "2026-12-11",
   "funds": [
     {
-      "changed_on": "2026-11-10",
-      "checked_on": "2026-12-09",
+      "changed_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "current_dist": 0.06,
       "freq": 12,
-      "latest_nav": 3.78,
-      "latest_nav_date": "2026-10-31",
+      "latest_nav": 3.62,
+      "latest_nav_date": "2026-11-30",
       "name": "Eagle Point Credit Co",
-      "nav_basis": "Midpoint of range $3.73-$3.83",
+      "nav_basis": "Midpoint of range $3.57-$3.67",
       "nav_post_date": "2026-10-13",
       "nav_source": "ECC NAV history table (https://www.eaglepointcreditcompany.com/our-fund)",
       "nii_qtr": 0.17,
-      "prior_nav": 4.17,
-      "prior_nav_date": "2026-09-30",
+      "prior_nav": 3.78,
+      "prior_nav_date": "2026-10-31",
       "qtrly_dist": 0.18,
       "sh_out_mm": 133.29,
       "ticker": "ECC",
-      "update_note": "New 10/31 NAV $3.78 (was 09/30 $4.17)."
+      "update_note": "New 11/30 NAV $3.62 (was 10/31 $3.78)."
     },
     {
-      "changed_on": "2026-11-11",
-      "checked_on": "2026-12-09",
+      "changed_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "current_dist": 0.11,
       "freq": 12,
-      "latest_nav": 11.97,
-      "latest_nav_date": "2026-10-31",
+      "latest_nav": 11.87,
+      "latest_nav_date": "2026-11-30",
       "name": "Eagle Point Income Co",
-      "nav_basis": "Midpoint of range $11.92-$12.02",
+      "nav_basis": "Midpoint of range $11.82-$11.92",
       "nav_post_date": "2026-10-13",
       "nav_source": "EIC NAV history table (https://www.eaglepointincome.com/our-fund)",
       "nii_qtr": 0.37,
-      "prior_nav": 12.39,
-      "prior_nav_date": "2026-09-30",
+      "prior_nav": 11.97,
+      "prior_nav_date": "2026-10-31",
       "qtrly_dist": 0.33,
       "sh_out_mm": 23.05,
       "ticker": "EIC",
-      "update_note": "New 10/31 NAV $11.97 (was 09/30 $12.39)."
+      "update_note": "New 11/30 NAV $11.87 (was 10/31 $11.97)."
     },
     {
       "changed_on": "",
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-12-09",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 7.98,
@@ -97,27 +97,27 @@
       "update_note": ""
     },
     {
-      "changed_on": "2026-11-13",
-      "checked_on": "2026-12-09",
+      "changed_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "current_dist": 0.06,
       "freq": 12,
-      "latest_nav": 2.68,
-      "latest_nav_date": "2026-10-31",
+      "latest_nav": 2.61,
+      "latest_nav_date": "2026-11-30",
       "name": "Carlyle Credit Income Fund",
       "nav_basis": "Point value (fund source)",
-      "nav_post_date": "2026-11-13",
-      "nav_source": "CCIF 8-K filed 2026-11-13",
+      "nav_post_date": "2026-12-10",
+      "nav_source": "CCIF 8-K filed 2026-12-10",
       "nii_qtr": 0.07,
-      "prior_nav": 3.05,
-      "prior_nav_date": "2026-09-30",
+      "prior_nav": 2.68,
+      "prior_nav_date": "2026-10-31",
       "qtrly_dist": 0.18,
       "sh_out_mm": 21.2,
       "ticker": "CCIF",
-      "update_note": "New 10/31 NAV $2.68 (was 09/30 $3.05)."
+      "update_note": "New 11/30 NAV $2.61 (was 10/31 $2.68)."
     },
     {
       "changed_on": "2026-11-20",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.58,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.62,
-      "chg_pct": -0.007576
+      "price": 2.59,
+      "chg_pct": -0.01145
     },
     "EIC": {
-      "price": 8.77,
-      "chg_pct": -0.007919
+      "price": 8.67,
+      "chg_pct": -0.011403000000000002
     },
     "OXLC": {
-      "price": 5.555,
-      "chg_pct": 0.024908
+      "price": 5.46,
+      "chg_pct": -0.017102
     },
     "SPMC": {
-      "price": 6.13,
-      "chg_pct": 0.0016339999999999998
+      "price": 6.09,
+      "chg_pct": -0.0065249999999999996
     },
     "EARN": {
-      "price": 2.4,
-      "chg_pct": 0.021277
+      "price": 2.3,
+      "chg_pct": -0.041666999999999996
     },
     "CCIF": {
-      "price": 1.34,
-      "chg_pct": -0.014705999999999999
+      "price": 1.33,
+      "chg_pct": -0.007463
     },
     "PDCC": {
-      "price": 6.4054,
-      "chg_pct": 6.2e-05
+      "price": 6.56,
+      "chg_pct": 0.024136
     }
   },
-  "prices_asof": "2026-12-09"
+  "prices_asof": "2026-12-11"
 }
