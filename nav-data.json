@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-15",
+  "asof": "2026-12-16",
   "funds": [
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.62,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.87,
@@ -41,7 +41,7 @@
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-16",
       "current_dist": 0.2,
       "freq": 12,
       "latest_nav": 10.49,
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-12-09",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 7.98,
@@ -79,7 +79,7 @@
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-16",
       "current_dist": 0.08,
       "freq": 12,
       "latest_nav": 4.16,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.61,
@@ -116,54 +116,54 @@
       "update_note": "New 11/30 NAV $2.61 (was 10/31 $2.68)."
     },
     {
-      "changed_on": "2026-11-20",
-      "checked_on": "2026-12-15",
+      "changed_on": "2026-12-16",
+      "checked_on": "2026-12-16",
       "current_dist": 0.13,
       "freq": 12,
-      "latest_nav": 9.58,
-      "latest_nav_date": "2026-10-31",
+      "latest_nav": 9.04,
+      "latest_nav_date": "2026-11-30",
       "name": "Pearl Diver Credit Co",
       "nav_basis": "Point value (fund source)",
-      "nav_post_date": "2026-11-20",
-      "nav_source": "PDCC 8-K filed 2026-11-20",
+      "nav_post_date": "2026-12-15",
+      "nav_source": "PDCC 8-K filed 2026-12-15",
       "nii_qtr": 0.33,
-      "prior_nav": 10.67,
-      "prior_nav_date": "2026-09-30",
+      "prior_nav": 9.58,
+      "prior_nav_date": "2026-10-31",
       "qtrly_dist": 0.39,
       "sh_out_mm": 6.8,
       "ticker": "PDCC",
-      "update_note": "New 10/31 NAV $9.58 (was 09/30 $10.67)."
+      "update_note": "New 11/30 NAV $9.04 (was 10/31 $9.58)."
     }
   ],
   "prices": {
     "ECC": {
-      "price": 2.5,
-      "chg_pct": -0.011858
+      "price": 2.45,
+      "chg_pct": -0.031621
     },
     "EIC": {
-      "price": 8.51,
-      "chg_pct": -0.007000999999999999
+      "price": 8.42,
+      "chg_pct": -0.017503
     },
     "OXLC": {
-      "price": 5.53,
-      "chg_pct": -0.008961
+      "price": 5.54,
+      "chg_pct": -0.007168
     },
     "SPMC": {
-      "price": 6.27,
-      "chg_pct": -0.011041
+      "price": 6.28,
+      "chg_pct": -0.009464
     },
     "EARN": {
       "price": 2.28,
       "chg_pct": -0.012987
     },
     "CCIF": {
-      "price": 1.33,
-      "chg_pct": 0.023077
+      "price": 1.32,
+      "chg_pct": 0.015385
     },
     "PDCC": {
-      "price": 6.86,
-      "chg_pct": 0.023881
+      "price": 6.5099,
+      "chg_pct": -0.028373
     }
   },
-  "prices_asof": "2026-12-15"
+  "prices_asof": "2026-12-16"
 }
