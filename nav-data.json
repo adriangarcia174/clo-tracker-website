@@ -137,32 +137,32 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.45,
-      "chg_pct": -0.031621
+      "price": 2.38,
+      "chg_pct": -0.028571
     },
     "EIC": {
-      "price": 8.42,
-      "chg_pct": -0.017503
+      "price": 8.38,
+      "chg_pct": -0.004751
     },
     "OXLC": {
-      "price": 5.54,
-      "chg_pct": -0.007168
+      "price": 5.51,
+      "chg_pct": -0.005415
     },
     "SPMC": {
-      "price": 6.28,
-      "chg_pct": -0.009464
+      "price": 6.16,
+      "chg_pct": -0.019108
     },
     "EARN": {
-      "price": 2.28,
-      "chg_pct": -0.012987
+      "price": 2.26,
+      "chg_pct": -0.008772
     },
     "CCIF": {
       "price": 1.32,
-      "chg_pct": 0.015385
+      "chg_pct": 0.0
     },
     "PDCC": {
-      "price": 6.5099,
-      "chg_pct": -0.028373
+      "price": 6.45,
+      "chg_pct": -0.009201
     }
   },
   "prices_asof": "2026-12-16"
