@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-17",
+  "asof": "2026-12-18",
   "funds": [
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.62,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.87,
@@ -41,7 +41,7 @@
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.2,
       "freq": 12,
       "latest_nav": 10.49,
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-12-09",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 7.98,
@@ -79,7 +79,7 @@
     },
     {
       "changed_on": "",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.08,
       "freq": 12,
       "latest_nav": 4.16,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.61,
@@ -117,7 +117,7 @@
     },
     {
       "changed_on": "2026-12-16",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.04,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.52,
-      "chg_pct": 0.063291
+      "price": 2.64,
+      "chg_pct": 0.113924
     },
     "EIC": {
-      "price": 8.53,
-      "chg_pct": 0.013064
+      "price": 8.54,
+      "chg_pct": 0.014252
     },
     "OXLC": {
-      "price": 5.24,
-      "chg_pct": -0.040293
+      "price": 5.25,
+      "chg_pct": -0.038462
     },
     "SPMC": {
-      "price": 6.27,
-      "chg_pct": 0.014563
+      "price": 6.23,
+      "chg_pct": 0.008091000000000001
     },
     "EARN": {
       "price": 2.47,
       "chg_pct": 0.112613
     },
     "CCIF": {
-      "price": 1.32,
-      "chg_pct": 0.007633999999999999
+      "price": 1.28,
+      "chg_pct": -0.022900999999999998
     },
     "PDCC": {
-      "price": 6.6,
-      "chg_pct": 0.015541000000000001
+      "price": 6.61,
+      "chg_pct": 0.017079999999999998
     }
   },
-  "prices_asof": "2026-12-17"
+  "prices_asof": "2026-12-18"
 }
