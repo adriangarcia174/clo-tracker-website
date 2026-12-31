@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "funds": [
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 3.62,
@@ -22,7 +22,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "current_dist": 0.11,
       "freq": 12,
       "latest_nav": 11.87,
@@ -60,7 +60,7 @@
     },
     {
       "changed_on": "2026-12-09",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 7.98,
@@ -98,7 +98,7 @@
     },
     {
       "changed_on": "2026-12-11",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "current_dist": 0.06,
       "freq": 12,
       "latest_nav": 2.61,
@@ -117,7 +117,7 @@
     },
     {
       "changed_on": "2026-12-16",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "current_dist": 0.13,
       "freq": 12,
       "latest_nav": 9.04,
@@ -137,33 +137,33 @@
   ],
   "prices": {
     "ECC": {
-      "price": 2.45,
-      "chg_pct": -0.02
+      "price": 2.42,
+      "chg_pct": -0.012244999999999999
     },
     "EIC": {
-      "price": 8.7,
-      "chg_pct": 0.001151
+      "price": 8.64,
+      "chg_pct": -0.0068969999999999995
     },
     "OXLC": {
-      "price": 5,
-      "chg_pct": -0.031008
+      "price": 4.98,
+      "chg_pct": -0.004
     },
     "SPMC": {
-      "price": 5.47,
-      "chg_pct": -0.072881
+      "price": 5.22,
+      "chg_pct": -0.045704
     },
     "EARN": {
-      "price": 2.48,
-      "chg_pct": -0.035019
+      "price": 2.42,
+      "chg_pct": -0.024194
     },
     "CCIF": {
-      "price": 1.28,
-      "chg_pct": -0.022900999999999998
+      "price": 1.26,
+      "chg_pct": -0.015625
     },
     "PDCC": {
-      "price": 5.85,
-      "chg_pct": 0.022727
+      "price": 5.99,
+      "chg_pct": 0.023932000000000002
     }
   },
-  "prices_asof": "2026-12-30"
+  "prices_asof": "2026-12-31"
 }
